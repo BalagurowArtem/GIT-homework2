@@ -1,0 +1,18 @@
+{% extends 'core/base.html' %}
+
+{% block content %}
+<h1>Добро пожаловать!</h1>
+<h2>Мастера:</h2>
+<ul>
+    {% for master in masters %}
+    <li>{{ master.name }}</li>
+    {% endfor %}
+</ul>
+
+<h2>Услуги:</h2>
+<ul>
+    {% for service in services %}
+    <li>{{ service.name }}</li>
+    {% endfor %}
+</ul>
+{% endblock %}

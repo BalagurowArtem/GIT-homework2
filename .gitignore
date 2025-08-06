@@ -1,0 +1,37 @@
+﻿# Django
+*.sqlite3
+*.pyc
+__pycache__/
+*.log
+*.pot
+*.py[co]
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+
+# Static files
+/staticfiles/
+/mediafiles/
+
+# Database migrations (можно исключить, но лучше хранить)
+# !/core/migrations/
+
+# Poetry
+poetry.lock
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
